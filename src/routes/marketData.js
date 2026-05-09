@@ -20,7 +20,7 @@ router.get('/', async (req, res) => {
         return res.status(400).json({ error: 'Missing required query parameter: date (format: YYYY/MM/DD)' });
     }
 
-    const url = `https://ime.co.ir/subsystems/ime/auction/auction.ashx?fr=false&f=${date}&t=${date}&m=1&c=1&s=0&p=0&lang=8&order=asc&offset=0&limit=1000`;
+    const url = `https://ime.co.ir/subsystems/ime/auction/auction.ashx?fr=false&f=${date}&t=${date}&m=1&c=0&s=0&p=0&lang=8&order=asc&offset=0&limit=1000`;
 
     try {
         logger.info(`Proxying market data request for date: ${date}`);
